@@ -19,6 +19,7 @@ Feel free to explore my repositories!
 
 ---
 ** 🤓 A Bit About Me:**
+
 I have a dog 🐶
 I lift 💪
 Not a coffee or tea person ☕️
