@@ -20,11 +20,11 @@ Feel free to explore my repositories!
 ---
 ** 🤓 A Bit About Me:**
 
-I have a dog 🐶
-I lift 💪
-Not a coffee or tea person ☕️
-Into anime - Demon Slayer is a favorite 🌸
-I like building things that involve physics and mathematics from scratch ⚛️
+* I have a dog 🐶
+* I lift 💪
+* Not a coffee or tea person ☕️
+* Into anime - Demon Slayer is a favorite 🌸
+* I like building things that involve physics and mathematics from scratch ⚛️
 
 <!--
 **ashutoshvrm05/ashutoshvrm05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
