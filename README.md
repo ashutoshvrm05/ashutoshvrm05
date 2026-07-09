@@ -18,7 +18,7 @@ I'm a B.Tech student and developer who loves bridging the gap between software, 
 Feel free to explore my repositories!
 
 ---
-** 🤓 A Bit About Me:**
+**🤓 A Bit About Me:**
 
 * I have a dog 🐶
 * I lift 💪
